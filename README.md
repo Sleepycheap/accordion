@@ -1,3 +1,11 @@
+# Accordion App Component Lesson
+
+Jonas React Accordion Lesson
+
+## Things Learned
+
+How to create an accordion collapsing component
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
